@@ -22,7 +22,7 @@
 Поля **Rows limit Chars limit** ограничивают количество строк или символов в **Transform text**.
 Установленный флаг **Refresh Highlight** позволяет видеть результаты во время ввода символов в поля **PCRE regexp** и **Replace expression**.
 
-Подсветка синтаксиса PCRE выражений похожа на https://regexp101.com.
+Подсветка синтаксиса PCRE выражений похожа на https://regex101.com.
 Использована грамматика PCRE https://github.com/bkiers/pcre-parser/blob/master/src/main/antlr4/nl/bigo/pcreparser/PCREParser.g4
 
 
