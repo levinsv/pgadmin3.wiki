@@ -25,4 +25,8 @@
 Подсветка синтаксиса PCRE выражений похожа на https://regex101.com.
 Использована грамматика PCRE https://github.com/bkiers/pcre-parser/blob/master/src/main/antlr4/nl/bigo/pcreparser/PCREParser.g4
 
+Дополнение внесенное commit (https://github.com/levinsv/pgadmin3/commit/feaaf49bc607e9eaa8bbd5a6b60eeffad09ccdc0).<br>
+Пример:<br>
+![image](https://github.com/user-attachments/assets/09f9539d-d8f8-40e7-ac70-c21bd92827fc)
+
 
