@@ -24,5 +24,8 @@
 <img width="562" height="273" alt="image" src="https://github.com/user-attachments/assets/39c9b47b-4c23-47be-890a-48eaaff859e6" />
 
 # Длинные строки
+Красной линией подчеркнуты ячейки значения которых обрезаны настроенным ограничением на размер колонки(в примере 1 000 000 символов).<br>
+Так же видно что GTK не корректно отображает такие длинные строки.<br>
+<img width="495" height="93" alt="image" src="https://github.com/user-attachments/assets/feeeb761-2d3c-4b30-8ac1-be4afd726636" />
 
 
